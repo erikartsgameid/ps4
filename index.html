@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#050b1a" id="meta-theme-color">
-  <meta name="description" content="WR GAMEBOX | PS4 Exploit Host & Gaming Hub Padang">
-  <title>WR GAMEBOX | PS4 Exploit Host</title>
+  <meta name="description" content="CACAK PLAYSTATION | Servis & Jasa Isi Game PS3">
+  <title>CACAK PLAYSTATION | PS4 Exploit Host</title>
   <style>
     :root,[data-theme="wr-neon"]{color-scheme:dark;--bg:#080a0d;--panel:#11151b;--panel2:#0c1015;--line:rgba(198,255,0,.22);--muted:#89939e;--text:#f5f7f2;--text-soft:#b9c1c8;--accent:#c6ff00;--gold:#e9ff8a;--accent-bg:rgba(198,255,0,.09);--accent-border:rgba(198,255,0,.45);--accent-glow:rgba(198,255,0,.16);--gold-glow:rgba(198,255,0,.18);--status-dot:#c6ff00;--term-bg:#07090c;--term-head:#171d23;--term-body:#080b0f;--term-text:#d8e2ce}
     [data-theme="gold-edition"]{color-scheme:dark;--bg:#100d08;--panel:#1b1710;--panel2:#120f0a;--line:rgba(255,190,70,.25);--muted:#b1a28b;--text:#fff8e9;--text-soft:#d6c7ad;--accent:#ffbd45;--gold:#fff0c2;--accent-bg:rgba(255,189,69,.1);--accent-border:rgba(255,189,69,.45);--accent-glow:rgba(255,189,69,.17);--gold-glow:rgba(255,189,69,.2);--status-dot:#ffbd45;--term-bg:#0b0906;--term-head:#211a10;--term-body:#0b0906;--term-text:#f6e5c4}
     [data-theme="crimson"]{color-scheme:dark;--bg:#10080b;--panel:#1d1116;--panel2:#120a0e;--line:rgba(255,65,105,.25);--muted:#b995a0;--text:#fff1f4;--text-soft:#dfc1ca;--accent:#ff4169;--gold:#ffc1ce;--accent-bg:rgba(255,65,105,.1);--accent-border:rgba(255,65,105,.46);--accent-glow:rgba(255,65,105,.18);--gold-glow:rgba(255,65,105,.2);--status-dot:#ff4169;--term-bg:#0b0608;--term-head:#241018;--term-body:#0b0608;--term-text:#f8dce4}
-    *{box-sizing:border-box}html,body{min-height:100%;margin:0}body{min-height:100vh;padding:26px 24px 32px;color:var(--text);background-color:#030713;background-image:linear-gradient(180deg,rgba(2,5,14,.60),rgba(2,5,14,.78)),url("assets/background.webp");background-position:center center;background-size:cover;background-attachment:fixed;background-repeat:no-repeat;font-family:Arial,"Segoe UI",sans-serif;overflow-x:hidden;position:relative}
+    *{box-sizing:border-box}html,body{min-height:100%;margin:0}body{min-height:100vh;padding:26px 24px 32px;color:var(--text);background-color:#030713;background-image:linear-gradient(180deg,rgba(2,5,14,.60),rgba(2,5,14,.78)),url("bg.png");background-position:center center;background-size:cover;background-attachment:fixed;background-repeat:no-repeat;font-family:Arial,"Segoe UI",sans-serif;overflow-x:hidden;position:relative}
     body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background:linear-gradient(120deg,transparent 0 48%,rgba(255,255,255,.025) 48.1% 48.3%,transparent 48.4%),radial-gradient(circle at 15% 80%,var(--accent-glow),transparent 28%);z-index:0}
     .shell{position:relative;z-index:1;width:min(1120px,100%);margin:0 auto}
     .topbar{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:13px 0 18px;margin-bottom:34px;border:0;border-bottom:1px solid rgba(255,255,255,.12);border-radius:0;background:transparent;box-shadow:none}
     .brand{display:flex;align-items:center;gap:13px;min-width:0}.brand-mark{width:76px;height:76px;flex:0 0 76px;display:block;object-fit:contain;border:0;border-radius:0;background:transparent;box-shadow:none;filter:drop-shadow(0 4px 12px rgba(0,125,255,.42));mix-blend-mode:screen;transform:none}.brand-name{margin:0;color:var(--text);font-size:19px;font-weight:1000;letter-spacing:.12em}.brand-sub{margin:5px 0 0;color:var(--muted);font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
     .top-controls{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.control-picker{display:inline-flex;align-items:center;gap:7px;padding:9px 11px;border:1px solid rgba(255,255,255,.13);border-radius:8px;background:rgba(255,255,255,.035)}.theme-swatch{width:8px;height:8px;border-radius:2px;background:var(--accent);box-shadow:0 0 9px var(--accent)}.control-picker label{font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.control-select{max-width:145px;border:0;background:transparent;color:var(--text);font-size:11px;font-weight:700;outline:none}.control-select option{background:#11151b;color:#fff}.top-status{display:inline-flex;align-items:center;gap:8px;padding:10px 13px;border:1px solid var(--accent-border);border-radius:7px;color:var(--accent);background:var(--accent-bg);font-size:9px;font-weight:900;letter-spacing:.13em}.dot{width:7px;height:7px;border-radius:50%;background:var(--status-dot);box-shadow:0 0 10px var(--status-dot);animation:pulseDot 1.8s infinite}
-    .hero-card{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:center;padding:38px 40px;margin-bottom:16px;border:1px solid rgba(255,255,255,.13);border-left:4px solid var(--accent);border-radius:3px;background:linear-gradient(110deg,rgba(255,255,255,.055),rgba(255,255,255,.018));box-shadow:0 22px 55px rgba(0,0,0,.26);overflow:hidden}.hero-card:after{content:"WR";position:absolute;right:28%;top:-48px;color:rgba(255,255,255,.025);font-size:240px;font-weight:1000;letter-spacing:-.12em;pointer-events:none}.hero-card>div{position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 10px;border:1px solid var(--accent-border);border-radius:3px;background:var(--accent-bg);color:var(--accent);font-size:9px;font-weight:900;letter-spacing:.16em}.hero-card h1{margin:18px 0 12px;font-size:clamp(38px,6vw,66px);line-height:.98;font-weight:1000;letter-spacing:-.055em}.hero-card h1 span{color:var(--accent)}.intro{max-width:570px;margin:0;color:var(--text-soft);font-size:14px;line-height:1.8}
+    .hero-card{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:center;padding:38px 40px;margin-bottom:16px;border:1px solid rgba(255,255,255,.13);border-left:4px solid var(--accent);border-radius:3px;background:linear-gradient(110deg,rgba(255,255,255,.055),rgba(255,255,255,.018));box-shadow:0 22px 55px rgba(0,0,0,.26);overflow:hidden}.hero-card:after{content:"CACAK";position:absolute;right:28%;top:-48px;color:rgba(255,255,255,.025);font-size:240px;font-weight:1000;letter-spacing:-.12em;pointer-events:none}.hero-card>div{position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 10px;border:1px solid var(--accent-border);border-radius:3px;background:var(--accent-bg);color:var(--accent);font-size:9px;font-weight:900;letter-spacing:.16em}.hero-card h1{margin:18px 0 12px;font-size:clamp(38px,6vw,66px);line-height:.98;font-weight:1000;letter-spacing:-.055em}.hero-card h1 span{color:var(--accent)}.intro{max-width:570px;margin:0;color:var(--text-soft);font-size:14px;line-height:1.8}
     .social-box{padding:18px;border:1px solid rgba(255,255,255,.12);border-radius:3px;background:rgba(0,0,0,.22)}.social-title{margin-bottom:13px;color:var(--muted);font-size:9px;font-weight:900;letter-spacing:.16em;text-transform:uppercase}.social-btn{display:flex;align-items:center;gap:13px;padding:13px 12px;margin-top:9px;border:1px solid rgba(255,255,255,.1);border-radius:3px;color:var(--text);text-decoration:none;background:rgba(255,255,255,.035);transition:transform .18s,border-color .18s,background .18s}.social-btn:hover{transform:translateX(4px);border-color:var(--accent-border);background:var(--accent-bg)}.social-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:3px;background:var(--accent);color:#080a0d}.social-icon svg{stroke:#080a0d}.social-meta{display:flex;flex-direction:column;gap:4px}.social-label{color:var(--muted);font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.social-handle{font-size:13px;font-weight:800}
     .meta-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}.meta-card{min-height:94px;padding:17px 16px;border:1px solid rgba(255,255,255,.1);border-radius:3px;background:var(--panel);position:relative;overflow:hidden}.meta-card:before{content:"";position:absolute;left:0;top:0;width:25px;height:2px;background:var(--accent)}.meta-label{margin-bottom:11px;color:var(--muted);font-size:9px;font-weight:900;letter-spacing:.15em;text-transform:uppercase}.meta-value{color:var(--text);font-size:15px;font-weight:900;letter-spacing:.01em}.clock-time{color:var(--accent);font-size:23px;font-weight:900;letter-spacing:.06em;font-variant-numeric:tabular-nums}.clock-date{margin-top:4px;color:var(--muted);font-size:10px}
     .terminal-card{border:1px solid rgba(255,255,255,.14);border-radius:3px;background:var(--term-bg);box-shadow:0 20px 45px rgba(0,0,0,.28);overflow:hidden}.terminal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 16px;border-bottom:1px solid rgba(255,255,255,.09);background:var(--term-head)}.terminal-title{display:flex;align-items:center;gap:12px;color:var(--text);font-size:10px;font-weight:900;letter-spacing:.14em}.traffic{display:flex;gap:5px}.traffic i{width:7px;height:7px;border-radius:50%;background:#65717c}.traffic i:first-child{background:#ff5f57}.traffic i:nth-child(2){background:#febc2e}.traffic i:nth-child(3){background:#28c840}.terminal-tag{color:var(--accent);font-size:9px;font-weight:800;letter-spacing:.1em}.terminal-body{padding:17px 19px;background:var(--term-body)}#console{display:block;min-height:180px;max-height:310px;overflow:auto;margin:0;color:var(--term-text);font-family:Consolas,Monaco,monospace;font-size:12px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere;scrollbar-width:thin;scrollbar-color:var(--accent) transparent}.terminal-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 16px;border-top:1px solid rgba(255,255,255,.08);color:var(--muted);font-size:9px;font-weight:700;letter-spacing:.04em}.term-foot-output{color:var(--accent)}.footer{margin-top:20px;padding:15px 10px;border-top:1px solid rgba(255,255,255,.12);color:var(--muted);text-align:center;font-size:10px;line-height:1.8;font-weight:700;letter-spacing:.04em}.footer strong{color:var(--text)}
@@ -39,10 +39,10 @@
     <!-- TOPBAR -->
     <header class="topbar">
       <div class="brand">
-        <img class="brand-mark" src="assets/wrgamebox.webp" alt="WR GAMEBOX">
+        <img class="brand-mark" src="logo.png" alt="CACAK PLAYSTATION">
         <div>
-          <p class="brand-name">WR GAMEBOX</p>
-          <p class="brand-sub" data-i18n="brandSub">Play More · Win More</p>
+          <p class="brand-name">CACAK PLAYSTATION</p>
+          <p class="brand-sub" data-i18n="brandSub">Jasa isi Game PS · Servis Ringan PS2 · PS3 · PS4</p>
         </div>
       </div>
 
@@ -59,8 +59,8 @@
           <span class="theme-swatch" aria-hidden="true"></span>
           <label for="theme-select" data-i18n="themeLabel">Tema</label>
           <select id="theme-select" class="control-select" aria-label="Pilih Tema UI">
-            <option value="wr-neon">WR Electric Blue</option>
-            <option value="gold-edition">WR Championship Gold</option>
+            <option value="wr-neon">Electric Blue</option>
+            <option value="gold-edition">Championship Gold</option>
             <option value="crimson">Crimson Neon</option>
           </select>
         </div>
@@ -75,33 +75,33 @@
     <!-- HERO & KONTAK -->
     <section class="hero-card" aria-labelledby="page-title">
       <div>
-        <div class="eyebrow">🎮 PLAYSTATION 4 · RENTAL & EXPLOIT HUB</div>
-        <h1 id="page-title">WR <span>GAMEBOX</span></h1>
+        <div class="eyebrow">🎮 PLAYSTATION 4 EXPLOIT</div>
+        <h1 id="page-title">CACAK <span>PLAYSTATION</span></h1>
         <p class="intro" data-i18n="introText">
-          Selamat datang di antarmuka resmi WR GAMEBOX Padang. Nikmati pengalaman bermain PS4 terbaik dan jalankan sistem host secara otomatis pada konsol di bawah ini.
+          Selamat datang di antarmuka resmi CACAK PLAYSTATION. Nikmati pengalaman bermain PS4 terbaik dan jalankan sistem host secara otomatis pada konsol di bawah ini.
         </p>
       </div>
 
       <div class="social-box">
         <div class="social-title" data-i18n="contactTitle">Info Booking & Sosial Media</div>
 
-        <a class="social-btn btn-ig" href="https://instagram.com/wr_gameboxpadang" target="_blank" rel="noopener">
+        <a class="social-btn btn-ig" href="https://instagram.com/eriksupratman.official" target="_blank" rel="noopener">
           <span class="social-icon" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
           </span>
           <span class="social-meta">
             <span class="social-label">Instagram Official</span>
-            <span class="social-handle">@wr_gameboxpadang</span>
+            <span class="social-handle">@eriksupratman.official</span>
           </span>
         </a>
 
-        <a class="social-btn btn-wa" href="https://wa.me/6283821345513" target="_blank" rel="noopener">
+        <a class="social-btn btn-wa" href="https://wa.me/6281378094083" target="_blank" rel="noopener">
           <span class="social-icon" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
           </span>
           <span class="social-meta">
             <span class="social-label">WhatsApp Admin</span>
-            <span class="social-handle">083821345513</span>
+            <span class="social-handle">0813-7809-4083</span>
           </span>
         </a>
       </div>
@@ -133,9 +133,9 @@
       <div class="terminal-head">
         <div class="terminal-title">
           <span class="traffic" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="term-log-label" data-i18n="termTitle">WR GAMEBOX EXECUTION LOG</span>
+          <span class="term-log-label" data-i18n="termTitle">CACAK PLAYSTATION EXECUTION LOG</span>
         </div>
-        <span class="terminal-tag" data-i18n="termTag">WR GAMEBOX / PS4 SYSTEM</span>
+        <span class="terminal-tag" data-i18n="termTag">CACAK PLAYSTATION / PS4 SYSTEM</span>
       </div>
       <div class="terminal-body">
         <pre id="console" aria-live="polite"></pre>
@@ -148,7 +148,7 @@
 
     <!-- FOOTER -->
     <footer class="footer">
-      <strong>WR GAMEBOX PADANG</strong> · Play More, Win More · IG: <strong>@wr_gameboxpadang</strong> · WA: <strong>083821345513</strong>
+      <strong>CACAK PLAYSTATION</strong> · Simpang Empat, Pasaman Barat · IG: <strong>@eriksupratman.official</strong> · WA: <strong>081378094083</strong>
     </footer>
   </main>
 
@@ -162,19 +162,19 @@
 
       var translations = {
         id: {
-          brandSub: "Play More · Win More",
+          brandSub: "Jasa isi Game PS · Servis Ringan PS2 · PS3 · PS4",
           langLabel: "Bahasa",
           themeLabel: "Tema",
           hostStatus: "SISTEM SIAP",
-          introText: "Selamat datang di antarmuka resmi WR GAMEBOX Padang. Nikmati pengalaman bermain PS4 terbaik dan jalankan sistem host secara otomatis pada konsol di bawah ini.",
+          introText: "Selamat datang di antarmuka resmi CACAK PLAYSTATION. Nikmati pengalaman bermain PS4 terbaik dan jalankan sistem host secara otomatis pada konsol di bawah ini.",
           contactTitle: "Info Booking & Sosial Media",
           metaPlatform: "Platform",
           metaFirmware: "Dukungan Firmware",
           metaStatus: "Mode Host",
           metaOutputVal: "Konsol Runtime Otomatis",
           metaClock: "Jam & Tanggal",
-          termTitle: "LOG EKSEKUSI WR GAMEBOX",
-          termTag: "WR GAMEBOX / SISTEM PS4",
+          termTitle: "LOG EKSEKUSI CACAK PLAYSTATION",
+          termTag: "CACAK PLAYSTATION / SISTEM PS4",
           termFootLeft: "● Output konsol aktif",
           termFootRight: "Jangan tutup halaman ini saat proses berjalan",
           days: ["Minggu", "Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu"],
@@ -184,19 +184,19 @@
           ]
         },
         en: {
-          brandSub: "Play More · Win More",
+          brandSub: "Jasa isi Game PS · Servis Ringan PS2 · PS3 · PS4",
           langLabel: "Lang",
           themeLabel: "Theme",
           hostStatus: "SYSTEM READY",
-          introText: "Welcome to the official WR GAMEBOX Padang interface. Enjoy the ultimate PS4 gaming experience and run the host system automatically in the console below.",
+          introText: "Welcome to the official CACAK PLAYSTATION. Enjoy the ultimate PS4 gaming experience and run the host system automatically in the console below.",
           contactTitle: "Booking & Social Media",
           metaPlatform: "Platform",
           metaFirmware: "Firmware Support",
           metaStatus: "Host Mode",
           metaOutputVal: "Auto Runtime Console",
           metaClock: "Date & Time",
-          termTitle: "WR GAMEBOX EXECUTION LOG",
-          termTag: "WR GAMEBOX / PS4 SYSTEM",
+          termTitle: "CACAK PLAYSTATION EXECUTION LOG",
+          termTag: "CACAK PLAYSTATION / PS4 SYSTEM",
           termFootLeft: "● Console output active",
           termFootRight: "Keep this page open while running",
           days: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
